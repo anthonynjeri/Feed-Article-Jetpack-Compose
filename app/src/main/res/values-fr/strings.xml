@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Feed Articles</string>
+
+    <!-- Splash -->
+    <string name="splash_title">Feed Articles</string>
+
+    <!-- Login Screen -->
+    <string name="login_screen_title">Connectez-vous</string>
+    <string name="login_hint">Login</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="no_account_register">Pas de compte ? Inscrivez-vous !</string>
+
+    <!-- Register Screen -->
+    <string name="register_screen_title">Nouveau Compte</string>
+    <string name="confirm_password_hint">Confirmation du mot de passe</string>
+    <string name="register_button">S\'inscrire</string>
+
+    <!-- Login and Password Validation -->
+    <string name="error_username_required">Le nom d\'utilisateur est requis</string>
+    <string name="error_password_required">Le mot de passe est requis</string>
+    <string name="error_confirm_password_required">Veuillez confirmer votre mot de passe</string>
+    <string name="error_invalid_username">Nom d\'utilisateur invalide</string>
+    <string name="error_invalid_password">Le mot de passe doit contenir au moins 8 caractères avec au moins une majuscule, une minuscule, un chiffre et un caractère spécial (!@#$%&amp;*£)</string>
+    <string name="error_passwords_do_not_match">Les mots de passe ne correspondent pas</string>
+
+
+    <!-- Main Screen -->
+    <string name="main_screen_title">Feed Articles</string>
+    <string name="filter_all">Tout</string>
+    <string name="filter_sport">Sport</string>
+    <string name="filter_manga">Manga</string>
+    <string name="filter_divers">Divers</string>
+    <string name="logout_button">Déconnexion</string>
+    <string name="add_article_button">Nouvel article</string>
+    <string name="swipe_to_delete">Supprimer</string>
+    <string name="refresh_button">Rafraîchir</string>
+
+    <!-- Article Categories -->
+    <string name="category_sport">Sport</string>
+    <string name="category_manga">Manga</string>
+    <string name="category_divers">Divers</string>
+    <string name="category_label">Cat.</string>
+
+    <!-- Article Detail -->
+    <string name="article_date_prefix">Du</string>
+    <string name="article_category_prefix">Cat.</string>
+
+    <!-- Create Article Screen -->
+    <string name="create_article_title">Nouvel Article</string>
+    <string name="article_title_hint">Titre</string>
+    <string name="article_content_hint">Contenu</string>
+    <string name="article_image_url_hint">Image URL</string>
+    <string name="save_article_button">Enregistrer</string>
+    <string name="error_title_too_long">Le titre ne peut pas dépasser 80 caractères</string>
+    <string name="error_title_empty">Le titre ne peut pas être vide</string>
+    <string name="error_content_empty">Le contenu ne peut pas être vide</string>
+
+    <!-- Edit Article Screen -->
+    <string name="edit_article_title">Edition Article</string>
+    <string name="update_article_button">Mettre à jour</string>
+
+    <!-- API Error Messages -->
+    <string name="error_login_already_used">Ce login est déjà utilisé</string>
+    <string name="error_account_not_created">Erreur : compte non créé</string>
+    <string name="error_bad_credentials">Login ou mot de passe incorrect</string>
+    <string name="error_unauthorized">Accès non autorisé</string>
+    <string name="error_article_not_found">Article introuvable</string>
+    <string name="error_article_not_created">Erreur : article non créé</string>
+    <string name="error_article_not_updated">Erreur : article non mis à jour</string>
+    <string name="error_ids_mismatch">Les identifiants (chemin et DTO) sont différents</string>
+    <string name="error_invalid_parameter">Paramètre invalide</string>
+    <string name="error_unauthorized_modification">Modification non autorisée (token invalide)</string>
+    <string name="error_article_not_deleted">Erreur : article non supprimé</string>
+    <string name="error_server">Erreur serveur, veuillez réessayer</string>
+    <string name="error_network">Erreur réseau, vérifiez votre connexion</string>
+    <string name="error_parameter">Paramètre invalide</string>
+    <string name="error_token_mismatch">Erreur d\'authentification, veuillez vous reconnecter</string>
+    <string name="error_unknown">Une erreur inconnue est survenue</string>
+    <string name="error_mysql">Erreur MySQL, veuillez réessayer plus tard</string>
+    <string name="error_delete_unauthorized_401">Suppression non-autorisée (mauvais token)</string>
+    <string name="error_delete_token_user_mismatch_422">Article non-supprimé (mauvais match token/user_id)</string>
+
+    <!-- Success Messages -->
+    <string name="success_account_created">Compte créé avec succès</string>
+    <string name="success_article_created">Article créé avec succès</string>
+    <string name="success_article_updated">Article mis à jour avec succès</string>
+    <string name="success_article_deleted">Article supprimé avec succès</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="cd_article_image">Image de l\'article</string>
+    <string name="cd_article_icon">Icône article</string>
+    <string name="cd_add_article">Ajouter un article</string>
+    <string name="cd_logout">Se déconnecter</string>
+    <string name="cd_refresh">Rafraîchir la liste</string>
+    <string name="cd_delete_article">Supprimer l\'article</string>
+    <string name="cd_app_logo">Logo Feed Articles</string>
+    <string name="error_article_not_updated_token_mismatch">Article non mis à jour (token/identifiant utilisateur incorrect)</string>
+</resources>

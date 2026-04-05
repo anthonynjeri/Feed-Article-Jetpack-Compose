@@ -1,0 +1,100 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Feed Articles</string>
+
+    <!-- Splash -->
+    <string name="splash_title">Feed Articles</string>
+
+    <!-- Login Screen -->
+    <string name="login_screen_title">Sign In</string>
+    <string name="login_hint">Login</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Sign in</string>
+    <string name="no_account_register">No account? Sign up!</string>
+
+    <!-- Register Screen -->
+    <string name="register_screen_title">New Account</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="register_button">Sign up</string>
+
+    <!-- Login and Password Validation -->
+    <string name="error_username_required">Username is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_confirm_password_required">Please confirm your password</string>
+    <string name="error_invalid_username">Invalid username</string>
+    <string name="error_invalid_password">Password must be at least 8 characters with at least one uppercase letter, one lowercase letter, one digit and one special character (!@#$%&amp;*£)</string>
+    <string name="error_passwords_do_not_match">Passwords do not match</string>
+
+
+    <!-- Main Screen -->
+    <string name="main_screen_title">Feed Articles</string>
+    <string name="filter_all">All</string>
+    <string name="filter_sport">Sport</string>
+    <string name="filter_manga">Manga</string>
+    <string name="filter_divers">Misc</string>
+    <string name="logout_button">Logout</string>
+    <string name="add_article_button">New article</string>
+    <string name="swipe_to_delete">Delete</string>
+    <string name="refresh_button">Refresh</string>
+
+    <!-- Article Categories -->
+    <string name="category_sport">Sport</string>
+    <string name="category_manga">Manga</string>
+    <string name="category_divers">Misc</string>
+    <string name="category_label">Cat.</string>
+
+    <!-- Article Detail -->
+    <string name="article_date_prefix">From</string>
+    <string name="article_category_prefix">Cat.</string>
+
+    <!-- Create Article Screen -->
+    <string name="create_article_title">New Article</string>
+    <string name="article_title_hint">Title</string>
+    <string name="article_content_hint">Content</string>
+    <string name="article_image_url_hint">Image URL</string>
+    <string name="save_article_button">Save</string>
+    <string name="error_title_too_long">Title cannot exceed 80 characters</string>
+    <string name="error_title_empty">Title cannot be empty</string>
+    <string name="error_content_empty">Content cannot be empty</string>
+
+    <!-- Edit Article Screen -->
+    <string name="edit_article_title">Edit Article</string>
+    <string name="update_article_button">Update</string>
+
+    <!-- API Error Messages -->
+    <string name="error_login_already_used">This login is already taken</string>
+    <string name="error_account_not_created">Error: account could not be created</string>
+    <string name="error_bad_credentials">Incorrect login or password</string>
+    <string name="error_unauthorized">Unauthorized access</string>
+    <string name="error_article_not_found">Article not found</string>
+    <string name="error_article_not_created">Error: article could not be created</string>
+    <string name="error_article_not_updated">Error: article could not be updated</string>
+    <string name="error_article_not_deleted">Error: article could not be deleted</string>
+    <string name="error_ids_mismatch">Path and body IDs do not match</string>
+    <string name="error_invalid_parameter">Invalid parameter</string>
+    <string name="error_unauthorized_modification">Unauthorized modification (invalid token)</string>
+    <string name="error_article_not_updated_token_mismatch">Article could not be updated (token/user ID mismatch)</string>
+    <string name="error_server">Server error, please try again</string>
+    <string name="error_network">Network error, please check your connection</string>
+    <string name="error_parameter">Invalid parameter</string>
+    <string name="error_token_mismatch">Authentication error, please log in again</string>
+    <string name="error_unknown">An unknown error occurred</string>
+    <string name="error_mysql">Database error, please try again later</string>
+    <string name="error_delete_unauthorized_401">Deletion unauthorized (invalid token)</string>
+    <string name="error_delete_token_user_mismatch_422">Article not deleted (token/user_id mismatch)</string>
+
+    <!-- Success Messages -->
+    <string name="success_account_created">Account created successfully</string>
+    <string name="success_article_created">Article created successfully</string>
+    <string name="success_article_updated">Article updated successfully</string>
+    <string name="success_article_deleted">Article deleted successfully</string>
+
+    <!-- Content Descriptions (Accessibility) -->
+    <string name="cd_article_image">Article image</string>
+    <string name="cd_article_icon">Article icon</string>
+    <string name="cd_add_article">Add an article</string>
+    <string name="cd_logout">Log out</string>
+    <string name="cd_refresh">Refresh list</string>
+    <string name="cd_delete_article">Delete article</string>
+    <string name="cd_app_logo">Feed Articles logo</string>
+</resources>
